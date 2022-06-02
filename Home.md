@@ -1,6 +1,6 @@
 # StarWiki
 
-**S**cene-level **T**racking **A**nd **R**econstruction represents a new set of method proposed by Haonan Chang and Prof. Abdeslam Boularias.
+**S**cene-level **T**racking **A**nd **R**econstruction represents a set of novel methods proposed by Haonan Chang and Prof. Abdeslam Boularias.
 
 We are aiming to provide a new tool to recording the geometry, deformation, transformation of all visible object in the scene simultaneously.
 
@@ -25,3 +25,11 @@ We provide a set of tool kits to solve real daliy-life robotics problems and sup
 ### StarHardware
 
 [StarHardware](https://github.com/changhaonan/StarHardware), a set of hardware tools for Star real robot experiment.
+
+## Cooperator List
+
+Thanks to a lot of our cooperators so far, we can finish these works today.
+
+## Published Works
+
+To be added...
