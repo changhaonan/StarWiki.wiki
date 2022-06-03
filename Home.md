@@ -1,8 +1,6 @@
 # StarWiki
 
-**S**cene-level **T**racking **A**nd **R**econstruction represents a set of novel methods proposed by Haonan Chang and Prof. Abdeslam Boularias.
-
-We are aiming to provide a new tool to recording the geometry, deformation, transformation of all visible object in the scene simultaneously.
+**S**cene-level **T**racking **A**nd **R**econstruction aims to provide a set of new tools to recording the geometry, deformation, aritculation, transformation of all visible object in the scene simultaneously.
 
 Such a powerful perception tool can be applied in learning from demonstration, reinforcement learning for robot manipulation and many other problems.
 
@@ -21,6 +19,12 @@ We provide a set of tool kits to solve real daliy-life robotics problems and sup
 ### StarLearning
 
 [StarLearning](https://github.com/changhaonan), a zoo of cutting edge learning tools we tested and integrated with our Star Pipeline.
+
+- GMA-RGBD
+
+- Segformer
+
+- HandPose-VirtualView
 
 ### StarHardware
 
