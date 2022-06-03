@@ -4,13 +4,17 @@ A zoo of cutting edge learning tools we tested and integrated with our Star Pipe
 
 ### Intro
 
-What kind of method we are using here. (If there is paper, then cite it here.) 
+What kind of method we are using here. (If there is paper, then cite it here.)
 
 What kind of modification we are doing here.
 
+Input: [shape, dtype], brief explantion.
+
+Output: [shape, dtype], brief explantion.
+
 ### Data
 
-What kind of data we are using. 
+What kind of data we are using.
 
 List their download pages.
 
