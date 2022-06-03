@@ -8,9 +8,13 @@ What kind of method we are using here. (If there is paper, then cite it here.)
 
 What kind of modification we are doing here.
 
-Input: [shape, dtype], brief explantion.
+Input-0: [shape, dtype], brief explantion.
 
-Output: [shape, dtype], brief explantion.
+Input-1: [shape, dtype], brief explantion ...
+
+Output-0: [shape, dtype], brief explantion.
+
+Output-1: [shape, dtype], brief explantion ...
 
 ### Data
 
@@ -21,7 +25,7 @@ List their download pages.
 If there is a data process script, then list command here
 
 ```
-Run data_process_example.sh
+(i.e.) Run data_process_example.sh
 ```
 
 ### Training
@@ -29,13 +33,13 @@ Run data_process_example.sh
 Train from scratch
 
 ```
-python train.py
+(i.e.) python train.py
 ```
 
 Fine tune
 
 ```
-python finetune.py
+(i.e.) python finetune.py
 ```
 
 ### Evaluation
@@ -43,7 +47,7 @@ python finetune.py
 Evaluate script or from command line
 
 ```
-python eval.py test.png
+(i.e.) python eval.py test.png
 ```
 
 ### Record
@@ -51,7 +55,7 @@ python eval.py test.png
 How to record this model to TorchScript
 
 ```
-python record.py
+(i.e.) python record.py
 ```
 
 ### Minimal Usage
